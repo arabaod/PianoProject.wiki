@@ -1,4 +1,6 @@
 # Overview
+Project by Bukunmi Araba and Marie Burgett
+
 The Piano Project is a simple project that takes inputs to form a 7-note piano and plays the song "Rudolph, the Red-Nosed Reindeer."  
 
 ## The Problem/Background
@@ -29,3 +31,11 @@ The piezo buzzers have different volumes when the piano notes are played and som
 
 ## Improvements We Could Have Made
 We would have used only Arduino piezo buzzers because of their high-quality sound. Our other buzzers were originally meant to be alarms and had very harsh sounds. Using the board's Wolfram chip would have saved some space, added portability to our design, and added clarity to our audio signals.
+
+## Conclusion
+Our Project takes inputs to form a 7-note piano and plays the "Rudolph, the Red-Nosed Reindeer" song. The user can turn on switch SW0, which will display the default messages for the piano notes and playback. The piano keys are currently set to SW17, SW16, SW15, SW14, SW13, SW12, and SW11 and play the notes A, B, C, D, E, F, and G, respectively. KEY2 is currently set as the playback button and will play the Rudolph song when pressed. To provide visual feedback to the user, LEDs will turn on when the notes or playback are playing. In this wiki we have discussed the background, design description, how to play the piano, results, and possible improvements we could have made.
+
+## References
+https://www.fpga4fun.com/MusicBox.html
+
+This is the reference we got the `musicROM.v` and `divide_by12.v` modules from. Two sections of code in `music.v` are also from this source. We made comments in the code that highlight these specific sections.
